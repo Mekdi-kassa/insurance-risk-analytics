@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Data and large files (Crucial for Task 2)
+data/*
+!data/.gitignore
+
+# IDEs
+.vscode/
+.idea/
